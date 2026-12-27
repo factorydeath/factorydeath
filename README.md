@@ -1,5 +1,5 @@
 <div align="center">
-<img src="terminal.svg" width="100%" alt="Терминал factorydeath: студент, учусь на системного администратора. Стек: Kotlin, Java, Jetpack Compose, JavaScript, Python.">
+<img src="terminal.svg" width="100%" alt="factorydeath terminal: student, studying to be a system administrator. Stack: Kotlin, Java, Jetpack Compose, JavaScript, Python.">
 </div>
 
 <p align="center">
